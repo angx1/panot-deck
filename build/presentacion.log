@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.10.12)  2 MAR 2026 14:23
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.10.12)  2 MAR 2026 14:27
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1065,7 +1065,7 @@ al/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
 [2
 
 ]
-<figures/lean-startup-book-cover.jpg, id=71, 665.48625pt x 1003.75pt>
+<figures/lean-startup-book-cover.jpg, id=59, 665.48625pt x 1003.75pt>
 File: figures/lean-startup-book-cover.jpg Graphic file (type jpg)
 <use figures/lean-startup-book-cover.jpg>
 Package pdftex.def Info: figures/lean-startup-book-cover.jpg  used on input lin
@@ -1096,7 +1096,7 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 [5
 
 ]
-<figures/tech-context.png, id=98, 5612.97pt x 3362.5625pt>
+<figures/tech-context.png, id=86, 5612.97pt x 3362.5625pt>
 File: figures/tech-context.png Graphic file (type png)
 <use figures/tech-context.png>
 Package pdftex.def Info: figures/tech-context.png  used on input line 195.
@@ -1108,50 +1108,6 @@ Package pdftex.def Info: figures/tech-context.png  used on input line 195.
  <./figures/tech-context.png>]
 
 [7
-
-]
-
-[8
-
-]
-
-[9
-
-]
-
-[10
-
-]
-
-[11
-
-]
-
-[12
-
-]
-
-[13
-
-]
-
-[14
-
-]
-
-[15
-
-]
-
-[16
-
-]
-
-[17
-
-]
-
-[18
 
 ]
 \tf@nav=\write6
@@ -1172,13 +1128,13 @@ LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
  ***********
 Package rerunfilecheck Info: File `presentacion.out' has not changed.
-(rerunfilecheck)             Checksum: 607C8BF03DC2B016D319FAB3FE264C45;477.
+(rerunfilecheck)             Checksum: C29B707B37508B6F7B9B70361A9D27F7;192.
  ) 
 Here is how much of TeX's memory you used:
- 27749 strings out of 473190
- 552091 string characters out of 5715799
- 937186 words of memory out of 5000000
- 50412 multiletter control sequences out of 15000+600000
+ 27690 strings out of 473190
+ 551572 string characters out of 5715799
+ 937184 words of memory out of 5000000
+ 50378 multiletter control sequences out of 15000+600000
  572885 words of font info for 69 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,15n,123p,387b,1063s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1191,10 +1147,10 @@ usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx0900.pfb></us
 r/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb></usr/
 local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx1095.pfb></usr/lo
 cal/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx1440.pfb>
-Output written on presentacion.pdf (18 pages, 497027 bytes).
+Output written on presentacion.pdf (7 pages, 487384 bytes).
 PDF statistics:
- 245 PDF objects out of 1000 (max. 8388607)
- 169 compressed objects within 2 object streams
- 42 named destinations out of 1000 (max. 500000)
- 141 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 148 PDF objects out of 1000 (max. 8388607)
+ 95 compressed objects within 1 object stream
+ 17 named destinations out of 1000 (max. 500000)
+ 117 words of extra memory for PDF output out of 10000 (max. 10000000)
 
