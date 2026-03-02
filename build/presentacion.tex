@@ -1,0 +1,261 @@
+\documentclass[aspectratio=169, 11pt]{beamer}
+
+% --- tema y colores -----------------------------------------------------------
+\usetheme{Madrid}
+\usecolortheme{default}
+
+\definecolor{upmblue}{RGB}{0, 62, 116}
+\definecolor{softgray}{RGB}{240, 240, 245}
+
+\setbeamercolor{palette primary}{bg=upmblue, fg=white}
+\setbeamercolor{palette secondary}{bg=upmblue!85, fg=white}
+\setbeamercolor{palette tertiary}{bg=upmblue!70, fg=white}
+\setbeamercolor{structure}{fg=upmblue}
+\setbeamercolor{title}{fg=white, bg=upmblue}
+\setbeamercolor{frametitle}{fg=upmblue, bg=white}
+\setbeamercolor{block title}{bg=upmblue, fg=white}
+\setbeamercolor{block body}{bg=softgray}
+\setbeamercolor{block title alerted}{bg=upmblue!70, fg=white}
+\setbeamercolor{block body alerted}{bg=softgray}
+\setbeamercolor{block title example}{bg=upmblue!50, fg=white}
+\setbeamercolor{block body example}{bg=softgray}
+\setbeamercolor{item}{fg=upmblue}
+
+% --- tipografía ---------------------------------------------------------------
+\usefonttheme{professionalfonts}
+\setbeamerfont{title}{series=\bfseries, size=\Large}
+\setbeamerfont{frametitle}{series=\bfseries}
+\setbeamerfont{footnote}{size=\tiny}
+
+% --- paquetes -----------------------------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc, fit}
+% \usepackage{fontawesome5}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{multicol}
+\usepackage{amsmath}
+
+% --- configuración general ----------------------------------------------------
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{%
+  \leavevmode\hbox{%
+    \begin{beamercolorbox}[wd=.33\paperwidth,ht=2.5ex,dp=1ex,center]{palette primary}%
+      \usebeamerfont{author in head/foot}\insertshortauthor
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.34\paperwidth,ht=2.5ex,dp=1ex,center]{palette secondary}%
+      \usebeamerfont{title in head/foot}\insertshorttitle
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.33\paperwidth,ht=2.5ex,dp=1ex,right]{palette tertiary}%
+      \usebeamerfont{date in head/foot}%
+      \insertframenumber{} / \inserttotalframenumber\hspace*{2ex}
+    \end{beamercolorbox}}%
+  \vskip0pt%
+}
+
+% --- metadatos ----------------------------------------------------------------
+\title[PANOT]{PANOT: Plataforma Móvil para la Gestión de las Relaciones Personales mediante la captura asistida de Interacciones}
+\subtitle{mediante la captura asistida de Interacciones}
+\author[Á. Rodríguez]{Ángel Rodríguez Morán\\[4pt]
+  {\small Tutora: Elvira Amador Domínguez}}
+\institute[UPM]{E.T.S. de Ingeniería de Sistemas Informáticos\\
+  Universidad Politécnica de Madrid}
+\date{Marzo 2026}
+
+
+
+\begin{document}
+
+\frame{\titlepage}
+
+\section{Introducción} % -----------------------------------------------------------------
+
+% --- Diapositiva: Problema y Solución -----------------------------------------
+\begin{frame}
+  \frametitle{Motivación}
+
+  \textbf{El problema}\\[6pt]
+  A nuestro cerebro \textbf{le cuesta retener} los detalles de nuestras interacciones sociales: contextos, intereses, matices emocionales\ldots
+
+  \vspace{10pt}
+  \textbf{Soluciones actuales}
+  \begin{itemize}
+    \item CRMs corporativos (Salesforce, HubSpot\ldots)
+    \item Agendas estáticas (contactos del teléfono)
+    \item PRMs apoyados por inteligencia artificial (Monica, Dex, Clay\ldots)
+  \end{itemize}
+  Todas o bien son orientadas a un entorno profesional, o bien transfieren la carga cognitiva al usuario.
+  
+  \vspace{10pt}
+  \textbf{PANOT}\\[4pt]
+  Humaniza la gestión de relaciones personales.
+
+\end{frame}
+
+% --- Diapositiva: Metodología -------------------------------------------------
+\begin{frame}
+  \frametitle{Metodología: Lean Startup}
+
+  El TFG materializa la fase \textbf{Construir} del ciclo de Eric Ries:
+
+  \vspace{10pt}
+  \begin{columns}[T]
+    \begin{column}{0.65\textwidth}
+      \begin{tikzpicture}[
+        box/.style={rounded corners=2pt, draw=upmblue, thick,
+          minimum width=1.8cm, minimum height=0.6cm,
+          font=\footnotesize\bfseries, text=upmblue, align=center},
+        arr/.style={->, >=Stealth, thick, upmblue}
+      ]
+        \node[box, fill=upmblue!30] (b) at (0,0) {Construir};
+        \node[box, fill=upmblue!8]  (m) at (2.7,0) {Medir};
+        \node[box, fill=upmblue!8]  (a) at (5.4,0) {Aprender};
+        \draw[arr] (b) -- (m);
+        \draw[arr] (m) -- (a);
+        \draw[arr, dashed] (a.south) to[out=-90, in=-90] (b.south);
+      \end{tikzpicture}
+
+      \vspace{7pt}
+      \begin{itemize}
+        \item El éxito se mide por la capacidad de generar \textbf{aprendizaje validado}.
+        \item El objetivo es un \textbf{artefacto de validación} (PMV).
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.2\textwidth}
+      \centering
+      \includegraphics[width=0.9\linewidth]{figures/lean-startup-book-cover.jpg}
+    \end{column}
+  \end{columns}
+
+
+\end{frame}
+
+% --- Índice / Guía para el tribunal ------------------------------------------
+\begin{frame}
+  \frametitle{Estructura de la presentación}
+
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{Contexto}
+      \begin{enumerate}
+        \item \textcolor{gray}{Introducción} {$\checkmark$}
+        \item Objetivos
+        \item Contexto Tecnológico
+      \end{enumerate}
+
+      \vspace{10pt}
+      \textbf{Ciclo de vida software}
+      \begin{enumerate}
+        \setcounter{enumi}{3}
+        \item Análisis y Especificación
+        \item Diseño del Sistema
+        \item Implementación
+      \end{enumerate}
+    \end{column}
+
+    \begin{column}{0.48\textwidth}
+      \textbf{Resultados y cierre}
+      \begin{enumerate}
+        \setcounter{enumi}{6}
+        \item Resultados y Verificación
+        \item Demo
+        \item Conclusiones y Trabajo Futuro
+      \end{enumerate}
+    \end{column}
+  \end{columns}
+
+\end{frame}
+
+\begin{frame}
+  \frametitle{Objetivos}
+
+  \begin{itemize}
+    \item \textbf{Objetivo general:}
+      Desarrollar una plataforma móvil para la gestión de relaciones personales mediante la captura asistida de interacciones.
+    \item \textbf{Objetivos específicos:}
+      \begin{itemize}
+        \item \textbf{O2:} Desarrollar un motor de procesamiento semántico basado en agentes
+        \item \textbf{O3:} Diseñar una arquitectura de software con enfoque local-first
+        \item \textbf{O4:} Implementar una experiencia de usuario voice-first
+        \item \textbf{O7:} Ejecutar el ciclo completo de lanzamiento comercial en la App Store
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Contexto tecnológico}
+  \centering
+  \includegraphics[width=0.75\linewidth]{figures/tech-context.png}
+
+\end{frame}
+
+% ==============================================================================
+%   CICLO DE VIDA SOFTWARE
+% ==============================================================================
+
+\section{Análisis}
+
+\begin{frame}
+  \frametitle{Historias de Usuario}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Requisitos Funcionales}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Requisitos No Funcionales}
+\end{frame}
+
+\section{Diseño}
+
+\begin{frame}
+  \frametitle{Arquitectura del Sistema}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Sistema Multi-Agente}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Modelado de Datos}
+\end{frame}
+
+\section{Implementación}
+
+\begin{frame}
+  \frametitle{Organización y Flujo de Trabajo}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Evolución Cronológica}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Despliegue y Lanzamiento}
+\end{frame}
+
+% ==============================================================================
+%   RESULTADOS Y CIERRE
+% ==============================================================================
+
+\section{Resultados}
+
+\begin{frame}
+  \frametitle{Verificación y Métricas}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Demo}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Conclusiones y Trabajo Futuro}
+\end{frame}
+
+\end{document}
