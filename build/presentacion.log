@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.10.12)  2 MAR 2026 14:27
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.10.12)  3 MAR 2026 13:29
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1096,11 +1096,11 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 [5
 
 ]
-<figures/tech-context.png, id=86, 5612.97pt x 3362.5625pt>
+<figures/tech-context.png, id=86, 4926.405pt x 2278.5125pt>
 File: figures/tech-context.png Graphic file (type png)
 <use figures/tech-context.png>
 Package pdftex.def Info: figures/tech-context.png  used on input line 195.
-(pdftex.def)             Requested size: 325.00801pt x 194.66447pt.
+(pdftex.def)             Requested size: 325.00801pt x 150.29884pt.
 
 
 [6
@@ -1147,7 +1147,7 @@ usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx0900.pfb></us
 r/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb></usr/
 local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx1095.pfb></usr/lo
 cal/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx1440.pfb>
-Output written on presentacion.pdf (7 pages, 487384 bytes).
+Output written on presentacion.pdf (7 pages, 436780 bytes).
 PDF statistics:
  148 PDF objects out of 1000 (max. 8388607)
  95 compressed objects within 1 object stream
