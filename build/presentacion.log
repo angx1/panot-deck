@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.10.12)  3 MAR 2026 13:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.10.12)  12 MAR 2026 13:10
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -167,8 +167,8 @@ erarithmetics.code.tex)
 (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
 (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
 \c@pgfmathroundto@lastzeros=\count296
-))) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/size11.clo
-File: size11.clo 2024/06/29 v1.4n Standard LaTeX file (size option)
+))) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/size10.clo
+File: size10.clo 2024/06/29 v1.4n Standard LaTeX file (size option)
 )
 (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
 (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
@@ -947,24 +947,24 @@ LaTeX Info: Redefining \% on input line 11.
 )
 \openout1 = `presentacion.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 106.
+LaTeX Font Info:    ... okay on input line 106.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 106.
+LaTeX Font Info:    ... okay on input line 106.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 106.
+LaTeX Font Info:    ... okay on input line 106.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 106.
+LaTeX Font Info:    ... okay on input line 106.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 106.
+LaTeX Font Info:    ... okay on input line 106.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 106.
+LaTeX Font Info:    ... okay on input line 106.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 106.
+LaTeX Font Info:    ... okay on input line 106.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 106.
+LaTeX Font Info:    ... okay on input line 106.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 106.
+LaTeX Font Info:    ... okay on input line 106.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -974,23 +974,23 @@ LaTeX Font Info:    ... okay on input line 72.
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: includehead includefoot 
-* h-part:(L,W,R)=(10.95003pt, 433.34402pt, 10.95003pt)
+* h-part:(L,W,R)=(10.00002pt, 435.24405pt, 10.00002pt)
 * v-part:(T,H,B)=(0.0pt, 256.0748pt, 0.0pt)
 * \paperwidth=455.24408pt
 * \paperheight=256.0748pt
-* \textwidth=433.34402pt
+* \textwidth=435.24405pt
 * \textheight=227.62207pt
-* \oddsidemargin=-61.31996pt
-* \evensidemargin=-61.31996pt
+* \oddsidemargin=-62.26997pt
+* \evensidemargin=-62.26997pt
 * \topmargin=-72.26999pt
 * \headheight=14.22636pt
 * \headsep=0.0pt
-* \topskip=11.0pt
+* \topskip=10.0pt
 * \footskip=14.22636pt
-* \marginparwidth=4.0pt
-* \marginparsep=10.0pt
+* \marginparwidth=3.0pt
+* \marginparsep=11.0pt
 * \columnsep=10.0pt
-* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
 * \hoffset=0.0pt
 * \voffset=0.0pt
 * \mag=1000
@@ -1022,7 +1022,7 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring OFF on input line 72.
+Package hyperref Info: Link coloring OFF on input line 106.
 
 (./presentacion.out) (./presentacion.out)
 \@outlinefile=\write5
@@ -1053,8 +1053,8 @@ Dictionary: translator-numbers-dictionary, Language: English
 tionary-English.dict
 Dictionary: translator-theorem-dictionary, Language: English 
 )
-LaTeX Info: Redefining \. on input line 72.
-LaTeX Info: Redefining \% on input line 72.
+LaTeX Info: Redefining \. on input line 106.
+LaTeX Info: Redefining \% on input line 106.
  (./presentacion.nav)
 
 [1
@@ -1065,12 +1065,12 @@ al/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
 [2
 
 ]
-<figures/lean-startup-book-cover.jpg, id=59, 665.48625pt x 1003.75pt>
+<figures/lean-startup-book-cover.jpg, id=75, 665.48625pt x 1003.75pt>
 File: figures/lean-startup-book-cover.jpg Graphic file (type jpg)
 <use figures/lean-startup-book-cover.jpg>
 Package pdftex.def Info: figures/lean-startup-book-cover.jpg  used on input lin
-e 136.
-(pdftex.def)             Requested size: 78.0002pt x 117.64197pt.
+e 170.
+(pdftex.def)             Requested size: 78.34218pt x 118.16272pt.
 
 
 [3
@@ -1096,11 +1096,11 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 [5
 
 ]
-<figures/tech-context.png, id=86, 4926.405pt x 2278.5125pt>
+<figures/tech-context.png, id=102, 4926.405pt x 2278.5125pt>
 File: figures/tech-context.png Graphic file (type png)
 <use figures/tech-context.png>
 Package pdftex.def Info: figures/tech-context.png  used on input line 195.
-(pdftex.def)             Requested size: 325.00801pt x 150.29884pt.
+(pdftex.def)             Requested size: 326.43303pt x 150.95943pt.
 
 
 [6
@@ -1108,6 +1108,87 @@ Package pdftex.def Info: figures/tech-context.png  used on input line 195.
  <./figures/tech-context.png>]
 
 [7
+
+]
+
+[8
+
+]
+
+[9
+
+]
+
+[10
+
+]
+
+[11
+
+]
+
+[12
+
+]
+
+[13
+
+]
+
+[14
+
+]
+
+[15
+
+]
+
+LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <10> not available
+(Font)              Font shape `T1/cmr/m/sc' tried instead on input line 378.
+
+
+
+[16
+
+]
+
+[17
+
+]
+
+[18
+
+]
+
+[19
+
+]
+
+[20
+
+]
+
+[21
+
+]
+
+[22
+
+]
+
+[23
+
+]
+
+[24
+
+]
+
+[25
+
+]
+
+[26
 
 ]
 \tf@nav=\write6
@@ -1128,29 +1209,44 @@ LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
  ***********
 Package rerunfilecheck Info: File `presentacion.out' has not changed.
-(rerunfilecheck)             Checksum: C29B707B37508B6F7B9B70361A9D27F7;192.
+(rerunfilecheck)             Checksum: 171988C836E9D734376420630CE93E4D;580.
  ) 
 Here is how much of TeX's memory you used:
- 27690 strings out of 473190
- 551572 string characters out of 5715799
- 937184 words of memory out of 5000000
- 50378 multiletter control sequences out of 15000+600000
- 572885 words of font info for 69 fonts, out of 8000000 for 9000
+ 27859 strings out of 473190
+ 553573 string characters out of 5715799
+ 940139 words of memory out of 5000000
+ 50496 multiletter control sequences out of 15000+600000
+ 578488 words of font info for 78 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,15n,123p,387b,1063s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam1
-0.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss0600.
-pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss0800.pf
-b></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss1000.pfb>
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss1095.pfb></
-usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx0900.pfb></us
-r/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb></usr/
-local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx1095.pfb></usr/lo
-cal/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx1440.pfb>
-Output written on presentacion.pdf (7 pages, 436780 bytes).
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb
+></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb>
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></
+usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></u
+sr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr
+/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/l
+ocal/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></u
+sr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfcc1000.pfb></usr
+/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsi1000.pfb></usr/l
+ocal/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss0500.pfb></usr/loc
+al/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss0700.pfb></usr/local
+/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss0800.pfb></usr/local/t
+exlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss0900.pfb></usr/local/tex
+live/2025/texmf-dist/fonts/type1/public/cm-super/sfss1000.pfb></usr/local/texli
+ve/2025/texmf-dist/fonts/type1/public/cm-super/sfss1200.pfb></usr/local/texlive
+/2025/texmf-dist/fonts/type1/public/cm-super/sfss1440.pfb></usr/local/texlive/2
+025/texmf-dist/fonts/type1/public/cm-super/sfsx0800.pfb></usr/local/texlive/202
+5/texmf-dist/fonts/type1/public/cm-super/sfsx0900.pfb></usr/local/texlive/2025/
+texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb></usr/local/texlive/2025/te
+xmf-dist/fonts/type1/public/cm-super/sfsx1440.pfb></usr/local/texlive/2025/texm
+f-dist/fonts/type1/public/cm-super/sfsx2488.pfb></usr/local/texlive/2025/texmf-
+dist/fonts/type1/public/cm-super/sftt0800.pfb></usr/local/texlive/2025/texmf-di
+st/fonts/type1/public/cm-super/sftt0900.pfb></usr/local/texlive/2025/texmf-dist
+/fonts/type1/public/cm-super/sftt1000.pfb>
+Output written on presentacion.pdf (26 pages, 678725 bytes).
 PDF statistics:
- 148 PDF objects out of 1000 (max. 8388607)
- 95 compressed objects within 1 object stream
- 17 named destinations out of 1000 (max. 500000)
- 117 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 384 PDF objects out of 1000 (max. 8388607)
+ 262 compressed objects within 3 object streams
+ 59 named destinations out of 1000 (max. 500000)
+ 149 words of extra memory for PDF output out of 10000 (max. 10000000)
 
