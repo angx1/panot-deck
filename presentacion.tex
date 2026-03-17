@@ -109,29 +109,72 @@
 
 \section{Introducción} % -----------------------------------------------------------------
 
-% --- Diapositiva: Problema y Solución -----------------------------------------
+% --- Diapositiva: Motivación --------------------------------------------------
 \begin{frame}
   \frametitle{Motivación}
 
-  \textbf{El problema}\\[6pt]
-  A nuestro cerebro \textbf{le cuesta retener} los detalles de nuestras interacciones sociales: contextos, intereses, matices emocionales\ldots
+  \textbf{El problema}\\[4pt]
+  Nuestro cerebro \textbf{no retiene} los detalles de nuestras interacciones
+  sociales: contextos, intereses, compromisos, matices emocionales\ldots
 
-  \vspace{10pt}
-  \textbf{Soluciones actuales}
+  \vspace{8pt}
+  \textbf{¿Qué existe hoy?}
   \begin{itemize}
-    \item CRMs corporativos (Salesforce, HubSpot\ldots)
-    \item Agendas estáticas (contactos del teléfono)
-    \item PRMs apoyados por inteligencia artificial (Monica, Dex, Clay\ldots)
+    \item CRMs corporativos (Salesforce, HubSpot) --- orientados al entorno profesional
+    \item Agendas estáticas (contactos del teléfono) --- sin contexto ni historia
+    \item PRMs con IA (Monica, Dex, Clay) --- complejos, carga cognitiva excesiva
   \end{itemize}
-  Todas o bien son orientadas a un entorno profesional, o bien poseen exceso de complejidad y transfieren la carga cognitiva al usuario.
-  
-  \vspace{10pt}
-  \textbf{PANOT}\\[4pt]
-  Humaniza la gestión de relaciones personales de manera simple y eficiente.
+
+  \vspace{8pt}
+  \begin{block}{PANOT: nuestra propuesta}
+    Plataforma móvil que \textbf{humaniza} la gestión de relaciones personales
+    mediante captura por \textbf{voz}, procesamiento \textbf{multi-agente}
+    y un grafo de \textbf{conocimiento}.
+  \end{block}
 
 \end{frame}
 
-% --- Diapositiva: Metodología -------------------------------------------------
+\transitionslide{2}
+
+\begin{frame}
+  \frametitle{Objetivos}
+
+  \begin{itemize}
+    \item \textbf{Objetivo general:}
+      Desarrollar una plataforma móvil para la gestión de relaciones personales mediante la captura asistida de interacciones.
+    \item \textbf{Objetivos específicos:}
+      \begin{itemize}
+        \item \textbf{O2:} Desarrollar un motor de procesamiento semántico basado en agentes
+        \item \textbf{O3:} Diseñar una arquitectura de software con enfoque local-first
+        \item \textbf{O4:} Implementar una experiencia de usuario voice-first
+        \item \textbf{O7:} Ejecutar el ciclo completo de lanzamiento comercial en la App Store
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Contexto tecnológico}
+  \centering
+  \includegraphics[width=0.70\linewidth]{figures/tech-context.png}
+
+  \vspace{8pt}
+  {\small
+  \textbf{Expo React Native} (multiplataforma) \enspace$\bullet$\enspace
+  \textbf{Supabase} (BaaS + PostgreSQL) \enspace$\bullet$\enspace
+  \textbf{PostHog + LangSmith} (observabilidad) \enspace$\bullet$\enspace
+  \textbf{LangChain} (sistemas multi-agentes) \enspace$\bullet$\enspace
+  \textbf{Stripe} (pagos)
+  }
+
+\end{frame}
+
+% ==============================================================================
+%   BLOQUE A — ANÁLISIS
+% ==============================================================================
+\section{Análisis}
+
+\transitionslide{4}
+
 \begin{frame}
   \frametitle{Metodología: Lean Startup}
 
@@ -166,40 +209,7 @@
     \end{column}
   \end{columns}
 
-
 \end{frame}
-
-\transitionslide{2}
-
-\begin{frame}
-  \frametitle{Objetivos}
-
-  \begin{itemize}
-    \item \textbf{Objetivo general:}
-      Desarrollar una plataforma móvil para la gestión de relaciones personales mediante la captura asistida de interacciones.
-    \item \textbf{Objetivos específicos:}
-      \begin{itemize}
-        \item \textbf{O2:} Desarrollar un motor de procesamiento semántico basado en agentes
-        \item \textbf{O3:} Diseñar una arquitectura de software con enfoque local-first
-        \item \textbf{O4:} Implementar una experiencia de usuario voice-first
-        \item \textbf{O7:} Ejecutar el ciclo completo de lanzamiento comercial en la App Store
-      \end{itemize}
-  \end{itemize}
-\end{frame}
-
-\begin{frame}
-  \frametitle{Contexto tecnológico}
-  \centering
-  \includegraphics[width=0.75\linewidth]{figures/tech-context.png}
-
-\end{frame}
-
-% ==============================================================================
-%   BLOQUE A — ANÁLISIS
-% ==============================================================================
-\section{Análisis}
-
-\transitionslide{4}
 
 \begin{frame}
   \frametitle{Hipótesis de Valor}
@@ -231,35 +241,73 @@
 \end{frame}
 
 \begin{frame}
-  \frametitle{Historias de Usuario}
-\end{frame}
+  \frametitle{Requisitos del Sistema}
 
-\begin{frame}
-  \frametitle{Features y Requisitos Funcionales}
-\end{frame}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{9 Historias de Usuario} agrupadas por hipótesis:
+      \begin{itemize}
+        \item \textbf{Captura sin fricción} (3 HU)\\
+          {\small Registro por voz, transcripción automática, procesamiento asíncrono.}
+        \item \textbf{Continuidad relacional} (3 HU)\\
+          {\small Cronología de interacciones, resúmenes contextuales, recordatorios.}
+        \item \textbf{Entendimiento contextual} (3 HU)\\
+          {\small Grafo semántico, detección de conexiones, búsqueda inteligente.}
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{17 RF} organizados en 5 features:
+      {\small
+      \begin{enumerate}
+        \item Gestión de contactos
+        \item Captura por voz
+        \item Registro de interacciones
+        \item Motor semántico multi-agente
+        \item Grafo de conocimiento
+      \end{enumerate}
+      }
 
-\begin{frame}
-  \frametitle{Requisitos No Funcionales}
+      \vspace{6pt}
+      \textbf{8 Requisitos No Funcionales}
+      {\small
+      \begin{itemize}
+        \item Disponibilidad offline (100\,\%)
+        \item Latencia $<$ 35\,s (asíncrono)
+        \item Coste por operación $<$ \$0,01
+        \item Privacidad y seguridad de datos
+      \end{itemize}
+      }
+    \end{column}
+  \end{columns}
+
 \end{frame}
 
 % ==============================================================================
-%   BLOQUE B — ARQUITECTURA
+%   BLOQUE B — DISEÑO
 % ==============================================================================
 \section{Diseño}
 
 \transitionslide{5}
 
 \begin{frame}
+  \frametitle{Arquitectura del Sistema}
+
+  \centering
+  \includegraphics[width=0.9\linewidth]{figures/architecture-diagram.png}
+
+\end{frame}
+
+\begin{frame}
   \frametitle{Decisiones de Diseño}
 
   {\small
-  La arquitectura se fundamenta en 5 ADRs. Las tres más relevantes:
+  Se diseñaron y documentaron \textbf{5 decisiones arquitectónicas} (ADRs). Las tres más relevantes:
 
   \vspace{8pt}
   \textbf{ADR-1: Arquitectura Offline-First}
   \begin{itemize}
-    \item La app se usa en contextos de networking (eventos, parkings\ldots) con conectividad intermitente.
-    \item Los datos se persisten localmente con \textbf{Legend State + AsyncStorage}.
+    \item[$\rightarrow$] La app se usa en contextos de networking (eventos, parkings\ldots) con conectividad intermitente.
+    \item Los datos se persisten localmente (\textbf{Legend State + AsyncStorage}).
     \item Sincronización automática con Supabase cuando hay conexión.
     \item Resultado: disponibilidad del 100\,\% de funcionalidades core sin conexión.
   \end{itemize}
@@ -275,79 +323,57 @@
   \textbf{ADR-4: Sistema Multi-Agente}
   \begin{itemize}
     \item Orquestador + agentes especializados vs.\ flujo lineal.
-    \item Modular, extensible y con separación de responsabilidades.
+    \item[$\rightarrow$] Modular, extensible y con separación de responsabilidades.
   \end{itemize}
   }
+
 \end{frame}
 
 \begin{frame}
   \frametitle{Sistema Multi-Agente}
-
+  {\small
   \begin{columns}[T]
-    \begin{column}{0.50\textwidth}
-      % Sustituir por: \includegraphics[width=\linewidth]{figures/multi-agent.png}
-      \begin{center}
-        \textit{(Figura 4.4 --- Diagrama del sistema multi-agente)}\\[4pt]
-        {\footnotesize Sustituir por \texttt{\textbackslash includegraphics}.}
-      \end{center}
+    \begin{column}{0.60\textwidth}
+      \includegraphics[width=\linewidth]{figures/multi-agent-diagram.png}
     \end{column}
 
-    \begin{column}{0.46\textwidth}
-      \textbf{Flujo de procesamiento:}
-      {\small
-      \begin{enumerate}
-        \item Entrada de voz del usuario
+    \begin{column}{0.30\textwidth}
+      \textbf{Componentes clave:}
+      \begin{itemize}
         \item Transcripción on-device (offline)
-        \item Se registra un proceso en la \textbf{Cola de Trabajo} del usuario, lo que despierta el  \textbf{Worker}.
-        \item El  \textbf{Worker} procesa el contenido y lo envía al  \textbf{Orquestador} del sistema multi-agente.
-        \item El \textbf{Orquestador} analiza el contenido y delega en agentes especializados:
+        \item \textbf{Cola de trabajo} por usuario
+        \item \textbf{Orquestador} + agentes especializados:
           \begin{itemize}
-            \item \texttt{ContactAgent}: CRUD de contactos
-            \item \texttt{GraphAgent}: gestión del grafo semántico
+            \item \texttt{ContactAgent}
+            \item \texttt{GraphAgent}
           \end{itemize}
-        \item Actualización del grafo de conocimiento
-      \end{enumerate}
-      }
-
-      
+      \end{itemize}
     \end{column}
   \end{columns}
-
+  }
 \end{frame}
 
 \begin{frame}
   \frametitle{Grafo de Conocimiento}
 
+  {\small
   \begin{columns}[T]
-    \begin{column}{0.46\textwidth}
-      {\small
-      
-      \textbf{Estructura:}
+    \begin{column}{0.42\textwidth}
       \begin{itemize}
-        \item \textbf{Nodos CONTACT}: uno por contacto del usuario.
-        \item \textbf{Nodos CONCEPT}: intereses, hobbies, empresas, emociones\ldots
-        \item \textbf{Aristas}: relaciones semánticamente tipadas entre nodos.
+        \item \textbf{Nodos CONTACT}: contactos del usuario
+        \item \textbf{Nodos CONCEPT}: intereses, hobbies, empresas\ldots
+        \item \textbf{Aristas}: relaciones semánticamente tipadas
       \end{itemize}
-      
+
       \vspace{8pt}
-      \textbf{Implementación:}
-      \begin{itemize}
-        \item Grafo sobre \textbf{PostgreSQL} (graph-on-SQL).
-        \item Búsqueda vectorial con \textbf{pgvector}.
-        \item Sin necesidad de base de datos de grafos dedicada.
-      \end{itemize}
-      }
+      Implementado como \textbf{graph-on-SQL} sobre PostgreSQL con \textbf{pgvector}.
     \end{column}
 
-    \begin{column}{0.50\textwidth}
-      % Sustituir por: \includegraphics[width=\linewidth]{figures/graph-example.png}
-      \begin{center}
-        \textit{(Figura 4.6 --- Ejemplo de grafo semántico)}\\[4pt]
-        {\footnotesize Sustituir por \texttt{\textbackslash includegraphics}.}
-      \end{center}
+    \begin{column}{0.55\textwidth}
+      \includegraphics[width=\linewidth]{figures/graph-on-sql-showcase.png}
     \end{column}
   \end{columns}
-
+  }
 \end{frame}
 
 
@@ -355,7 +381,7 @@
   \frametitle{Matching Semántico}
 
   Para cada concepto entrante, se genera un embedding y se calcula la \textbf{similitud coseno} $s$
-  con los nodos existentes (pgvector):
+  con los nodos existentes:
 
   \vspace{6pt}
   \[
@@ -366,14 +392,80 @@
     \end{cases}
   \]
 
-  \vspace{6pt}
-  \textbf{Ejemplo real:}
-  \begin{itemize}
-    \item Se crea el contacto \textit{Pedro} $\rightarrow$ el sistema genera su grafo (hobbies, universidad\ldots).
-    \item Se crea el contacto \textit{Pepe} $\rightarrow$ el matching detecta que ambos comparten
-      <<Universidad Complutense>> y <<pádel>>.
-    \item El sistema descubre la conexión \textbf{sin intervención del usuario}.
-  \end{itemize}
+
+\end{frame}
+
+\begin{frame}
+  \frametitle{Ejemplo Real --- Paso 1: El usuario registra a Pedro}
+
+ 
+
+  \vspace{4pt}
+  \begin{columns}[c]
+    \begin{column}{0.40\textwidth}
+      El usuario describe a Pedro por voz. El sistema transcribe, procesa y genera su grafo semántico.
+      \includegraphics[width=0.9\linewidth]{figures/desc-pedro.jpg}
+    \end{column}
+    \begin{column}{0.55\textwidth}
+      \centering
+      \includegraphics[width=0.65\linewidth]{figures/grafo-pedro.png}
+    \end{column}
+  \end{columns}
+
+\end{frame}
+
+\begin{frame}
+  \frametitle{Ejemplo Real --- Paso 2: El usuario registra a Pepe}
+
+  \vspace{4pt}
+  \begin{columns}[c]
+    \begin{column}{0.40\textwidth}
+      El usuario describe a Pepe por voz. El sistema genera su grafo y, además, busca coincidencias con los nodos existentes.
+      \includegraphics[width=0.9\linewidth]{figures/desc-pepe.jpg}
+    \end{column}
+    \begin{column}{0.55\textwidth}
+      \centering
+      \includegraphics[width=0.8\linewidth]{figures/grafo-pepe.png}
+    \end{column}
+  \end{columns}
+
+\end{frame}
+
+\begin{frame}
+  \frametitle{Matching --- <<Universidad Complutense>> ($s = 0{,}89$)}
+
+  {\small El sistema detecta <<Universidad Complutense>> con $s = 0{,}89$. Como $0{,}47 \leq s < 0{,}90$ $\rightarrow$ \textsc{crear} + \textsc{relacionar}.}
+
+  \vspace{4pt}
+  \begin{columns}[c]
+    \begin{column}{0.32\textwidth}
+      \centering
+      \includegraphics[width=\linewidth]{figures/relacionado-complutense.png}
+    \end{column}
+    \begin{column}{0.65\textwidth}
+      \centering
+      \includegraphics[width=0.9\linewidth]{figures/grafo-pedro-pepe-universidad.png}
+    \end{column}
+  \end{columns}
+
+\end{frame}
+
+\begin{frame}
+  \frametitle{Matching --- <<pádel>> ($s = 0{,}99$)}
+
+  {\small El sistema detecta <<pádel>> con $s = 0{,}99$. Como $s \geq 0{,}90$ $\rightarrow$ \textsc{reutilizar}. Ambos contactos quedan conectados \textbf{sin intervención del usuario}.}
+
+  \vspace{4pt}
+  \begin{columns}[c]
+    \begin{column}{0.32\textwidth}
+      \centering
+      \includegraphics[width=\linewidth]{figures/relacionado-padel.png}
+    \end{column}
+    \begin{column}{0.65\textwidth}
+      \centering
+      \includegraphics[width=0.9\linewidth]{figures/grafo-pedro-pepe-padel.png}
+    \end{column}
+  \end{columns}
 
 \end{frame}
 
@@ -389,13 +481,11 @@
 
   % --- Primera fila: tablero Kanban (gráfico ancho) ---
   \begin{center}
-    % Sustituir por: \includegraphics[width=0.8\linewidth]{figures/kanban.png}
-    \textit{(Figura 4.2 --- Tablero Kanban)}\\[4pt]
-    {\footnotesize Sustituir por \texttt{\textbackslash includegraphics}.}
+    \includegraphics[width=0.7\linewidth]{figures/tablero-kanban.png}
   \end{center}
 
-  \vspace{1.8em}
-
+  \vspace{1em}
+{\small
   % --- Segunda fila: dos columnas debajo del gráfico ---
   \begin{columns}[T,totalwidth=\linewidth]
     \begin{column}{0.48\linewidth}
@@ -408,7 +498,7 @@
       \end{itemize}
     \end{column}
     \begin{column}{0.48\linewidth}
-      \textbf{Kanban con WIP = 1}
+      \textbf{Tablero Kanban}
       \begin{itemize}
         \item Backlog $\rightarrow$ In Progress $\rightarrow$ In Review $\rightarrow$ Done
         \item Límite de 1 tarea simultánea para eliminar cambios de contextos.
@@ -416,7 +506,7 @@
       \end{itemize}
     \end{column}
   \end{columns}
-
+}
 \end{frame}
 
 
@@ -449,7 +539,7 @@
 
   \vspace{8pt}
   \begin{itemize}
-    \item \textbf{4 meses} de desarrollo, \textbf{5 repositorios} en la organización \texttt{panot-hq}.
+    \item \textbf{4 meses} de desarrollo individual, \textbf{5 repositorios} en la organización \texttt{panot-hq}.
     \item Aplicación \textbf{aprobada en la App Store} tras 3 iteraciones con el equipo de revisión de Apple.
     \item Lanzamiento público en \textbf{Product Hunt} (02/02/2026).
   \end{itemize}
@@ -553,25 +643,26 @@
 \transitionslide{9}
 
 \begin{frame}
-  \frametitle{Conclusiones y Trabajo Futuro}
+  \frametitle{Contribuciones y Trabajo Futuro}
 
-  \textbf{Lo conseguido}
-  \begin{itemize}
-    \item De una idea a una \textbf{aplicación publicada en la App Store}.
-    \item Se ha validado que la IA puede \textbf{reducir la carga cognitiva} en la gestión
-      de relaciones personales, mediante un motor multi-agente que extrae y estructura
-      información de forma autónoma.
-    \item El sistema es \textbf{técnica y económicamente viable}: latencia y costes dentro de los umbrales definidos.
-    \item Arquitectura local-first con disponibilidad 100\,\% offline.
-  \end{itemize}
+  \textbf{Contribuciones del TFG}
+  \begin{enumerate}
+    \item \textbf{Sistema multi-agente} para procesamiento semántico de interacciones
+      personales (diseño, implementación y despliegue).
+    \item \textbf{Grafo de conocimiento} con matching semántico vectorial sobre PostgreSQL
+      --- descubre conexiones entre contactos sin intervención del usuario.
+    \item \textbf{Arquitectura offline-first} con sincronización diferida:
+      100\,\% de funcionalidades core disponibles sin conexión.
+    \item \textbf{Producto completo publicado} en la App Store y lanzado en Product Hunt,
+      validando el ciclo completo de desarrollo y lanzamiento.
+  \end{enumerate}
 
-  \vspace{10pt}
+  \vspace{6pt}
   \textbf{Trabajo futuro}
   \begin{itemize}
-    \item \textbf{Android}: ampliar la base de usuarios con un módulo nativo de transcripción.
-    \item \textbf{LLMs on-device}: inferencia local (Apple Intelligence) para eliminar costes y
-      dependencia de proveedores externos $\rightarrow$ privacidad total.
-    \item \textbf{Backend propio}: migración de Supabase a microservicios para eliminar vendor lock-in.
+    \item \textbf{Android:} módulo nativo de transcripción para ampliar base de usuarios.
+    \item \textbf{LLMs on-device:} inferencia local (Apple Intelligence) $\rightarrow$ privacidad total.
+    \item \textbf{Backend propio:} microservicios para eliminar vendor lock-in.
   \end{itemize}
 
 \end{frame}

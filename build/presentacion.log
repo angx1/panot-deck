@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.10.12)  12 MAR 2026 13:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.10.12)  17 MAR 2026 12:49
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1065,51 +1065,50 @@ al/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
 [2
 
 ]
-<figures/lean-startup-book-cover.jpg, id=75, 665.48625pt x 1003.75pt>
-File: figures/lean-startup-book-cover.jpg Graphic file (type jpg)
-<use figures/lean-startup-book-cover.jpg>
-Package pdftex.def Info: figures/lean-startup-book-cover.jpg  used on input lin
-e 170.
-(pdftex.def)             Requested size: 78.34218pt x 118.16272pt.
-
-
-[3
-
- <./figures/lean-startup-book-cover.jpg>]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 172
+LaTeX Font Info:    Trying to load font information for U+msa on input line 137
 .
-
-(/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 172
+LaTeX Font Info:    Trying to load font information for U+msb on input line 137
 .
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 
+[3
+
+]
+
 [4
 
 ]
+<figures/tech-context.png, id=108, 4926.405pt x 2278.5125pt>
+File: figures/tech-context.png Graphic file (type png)
+<use figures/tech-context.png>
+Package pdftex.def Info: figures/tech-context.png  used on input line 169.
+(pdftex.def)             Requested size: 304.6695pt x 140.91168pt.
+
 
 [5
 
-]
-<figures/tech-context.png, id=102, 4926.405pt x 2278.5125pt>
-File: figures/tech-context.png Graphic file (type png)
-<use figures/tech-context.png>
-Package pdftex.def Info: figures/tech-context.png  used on input line 195.
-(pdftex.def)             Requested size: 326.43303pt x 150.95943pt.
-
+ <./figures/tech-context.png>]
 
 [6
 
- <./figures/tech-context.png>]
+]
+<figures/lean-startup-book-cover.jpg, id=126, 665.48625pt x 1003.75pt>
+File: figures/lean-startup-book-cover.jpg Graphic file (type jpg)
+<use figures/lean-startup-book-cover.jpg>
+Package pdftex.def Info: figures/lean-startup-book-cover.jpg  used on input lin
+e 212.
+(pdftex.def)             Requested size: 78.34218pt x 118.16272pt.
+
 
 [7
 
-]
+ <./figures/lean-startup-book-cover.jpg>]
 
 [8
 
@@ -1122,55 +1121,139 @@ Package pdftex.def Info: figures/tech-context.png  used on input line 195.
 [10
 
 ]
+<figures/architecture-diagram.png, id=158, 3489.035pt x 1314.9125pt>
+File: figures/architecture-diagram.png Graphic file (type png)
+<use figures/architecture-diagram.png>
+Package pdftex.def Info: figures/architecture-diagram.png  used on input line 2
+98.
+(pdftex.def)             Requested size: 391.71698pt x 147.61028pt.
+
 
 [11
 
-]
+ <./figures/architecture-diagram.png>]
 
 [12
 
 ]
+<figures/multi-agent-diagram.png, id=173, 3070.47125pt x 1508.63625pt>
+File: figures/multi-agent-diagram.png Graphic file (type png)
+<use figures/multi-agent-diagram.png>
+Package pdftex.def Info: figures/multi-agent-diagram.png  used on input line 35
+4.
+(pdftex.def)             Requested size: 261.14908pt x 128.31296pt.
+
 
 [13
 
-]
+ <./figures/multi-agent-diagram.png>]
+<figures/graph-on-sql-showcase.png, id=183, 1544.77126pt x 714.67pt>
+File: figures/graph-on-sql-showcase.png Graphic file (type png)
+<use figures/graph-on-sql-showcase.png>
+Package pdftex.def Info: figures/graph-on-sql-showcase.png  used on input line 
+377.
+(pdftex.def)             Requested size: 239.38554pt x 110.73999pt.
+
 
 [14
 
-]
+ <./figures/graph-on-sql-showcase.png>]
+
+LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <10> not available
+(Font)              Font shape `T1/cmr/m/sc' tried instead on input line 396.
+
+
 
 [15
 
 ]
-
-LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <10> not available
-(Font)              Font shape `T1/cmr/m/sc' tried instead on input line 378.
-
+<figures/desc-pedro.jpg, id=205, 996.72375pt x 261.97874pt>
+File: figures/desc-pedro.jpg Graphic file (type jpg)
+<use figures/desc-pedro.jpg>
+Package pdftex.def Info: figures/desc-pedro.jpg  used on input line 417.
+(pdftex.def)             Requested size: 156.68439pt x 41.18192pt.
+<figures/grafo-pedro.png, id=206, 4597.175pt x 5709.33pt>
+File: figures/grafo-pedro.png Graphic file (type png)
+<use figures/grafo-pedro.png>
+Package pdftex.def Info: figures/grafo-pedro.png  used on input line 417.
+(pdftex.def)             Requested size: 155.59914pt x 193.22606pt.
 
 
 [16
 
-]
+ <./figures/desc-pedro.jpg> <./figures/grafo-pedro.png>]
+<figures/desc-pepe.jpg, id=215, 1002.74625pt x 240.9pt>
+File: figures/desc-pepe.jpg Graphic file (type jpg)
+<use figures/desc-pepe.jpg>
+Package pdftex.def Info: figures/desc-pepe.jpg  used on input line 436.
+(pdftex.def)             Requested size: 156.68439pt x 37.64052pt.
+<figures/grafo-pepe.png, id=216, 5074.96pt x 4583.1225pt>
+File: figures/grafo-pepe.png Graphic file (type png)
+<use figures/grafo-pepe.png>
+Package pdftex.def Info: figures/grafo-pepe.png  used on input line 436.
+(pdftex.def)             Requested size: 191.50916pt x 172.94363pt.
+
 
 [17
 
-]
+ <./figures/desc-pepe.jpg> <./figures/grafo-pepe.png>]
+
+LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <9> not available
+(Font)              Font shape `T1/cmr/m/sc' tried instead on input line 455.
+
+<figures/relacionado-complutense.png, id=225, 417.56pt x 229.85875pt>
+File: figures/relacionado-complutense.png Graphic file (type png)
+<use figures/relacionado-complutense.png>
+Package pdftex.def Info: figures/relacionado-complutense.png  used on input lin
+e 455.
+(pdftex.def)             Requested size: 139.28128pt x 76.67082pt.
+<figures/grafo-pedro-pepe-universidad.png, id=226, 8778.7975pt x 6448.09pt>
+File: figures/grafo-pedro-pepe-universidad.png Graphic file (type png)
+<use figures/grafo-pedro-pepe-universidad.png>
+Package pdftex.def Info: figures/grafo-pedro-pepe-universidad.png  used on inpu
+t line 455.
+(pdftex.def)             Requested size: 254.61365pt x 186.94063pt.
+
 
 [18
 
-]
+ <./figures/relacionado-complutense.png> <./figures/grafo-pedro-pepe-universida
+d.png>]
+<figures/relacionado-padel.png, id=240, 417.56pt x 225.84375pt>
+File: figures/relacionado-padel.png Graphic file (type png)
+<use figures/relacionado-padel.png>
+Package pdftex.def Info: figures/relacionado-padel.png  used on input line 474.
+
+(pdftex.def)             Requested size: 139.28128pt x 75.3316pt.
+<figures/grafo-pedro-pepe-padel.png, id=241, 8778.7975pt x 6448.09pt>
+File: figures/grafo-pedro-pepe-padel.png Graphic file (type png)
+<use figures/grafo-pedro-pepe-padel.png>
+Package pdftex.def Info: figures/grafo-pedro-pepe-padel.png  used on input line
+ 474.
+(pdftex.def)             Requested size: 254.61365pt x 186.94063pt.
+
+Overfull \vbox (1.64056pt too high) detected at line 474
+ []
+
+
 
 [19
 
-]
+ <./figures/relacionado-padel.png> <./figures/grafo-pedro-pepe-padel.png>]
 
 [20
 
 ]
+<figures/tablero-kanban.png, id=259, 1477.52pt x 347.2975pt>
+File: figures/tablero-kanban.png Graphic file (type png)
+<use figures/tablero-kanban.png>
+Package pdftex.def Info: figures/tablero-kanban.png  used on input line 514.
+(pdftex.def)             Requested size: 304.6695pt x 71.60979pt.
+
 
 [21
 
-]
+ <./figures/tablero-kanban.png>]
 
 [22
 
@@ -1189,6 +1272,22 @@ LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <10> not available
 ]
 
 [26
+
+]
+
+[27
+
+]
+
+[28
+
+]
+
+[29
+
+]
+
+[30
 
 ]
 \tf@nav=\write6
@@ -1212,41 +1311,45 @@ Package rerunfilecheck Info: File `presentacion.out' has not changed.
 (rerunfilecheck)             Checksum: 171988C836E9D734376420630CE93E4D;580.
  ) 
 Here is how much of TeX's memory you used:
- 27859 strings out of 473190
- 553573 string characters out of 5715799
+ 27996 strings out of 473190
+ 557738 string characters out of 5715799
  940139 words of memory out of 5000000
- 50496 multiletter control sequences out of 15000+600000
- 578488 words of font info for 78 fonts, out of 8000000 for 9000
+ 50623 multiletter control sequences out of 15000+600000
+ 580395 words of font info for 84 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,15n,123p,387b,1063s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb
 ></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb>
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></
-usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></u
-sr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr
-/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/l
-ocal/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></u
-sr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfcc1000.pfb></usr
-/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsi1000.pfb></usr/l
-ocal/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss0500.pfb></usr/loc
-al/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss0700.pfb></usr/local
-/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss0800.pfb></usr/local/t
-exlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss0900.pfb></usr/local/tex
-live/2025/texmf-dist/fonts/type1/public/cm-super/sfss1000.pfb></usr/local/texli
-ve/2025/texmf-dist/fonts/type1/public/cm-super/sfss1200.pfb></usr/local/texlive
-/2025/texmf-dist/fonts/type1/public/cm-super/sfss1440.pfb></usr/local/texlive/2
-025/texmf-dist/fonts/type1/public/cm-super/sfsx0800.pfb></usr/local/texlive/202
-5/texmf-dist/fonts/type1/public/cm-super/sfsx0900.pfb></usr/local/texlive/2025/
-texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb></usr/local/texlive/2025/te
-xmf-dist/fonts/type1/public/cm-super/sfsx1440.pfb></usr/local/texlive/2025/texm
-f-dist/fonts/type1/public/cm-super/sfsx2488.pfb></usr/local/texlive/2025/texmf-
-dist/fonts/type1/public/cm-super/sftt0800.pfb></usr/local/texlive/2025/texmf-di
-st/fonts/type1/public/cm-super/sftt0900.pfb></usr/local/texlive/2025/texmf-dist
-/fonts/type1/public/cm-super/sftt1000.pfb>
-Output written on presentacion.pdf (26 pages, 678725 bytes).
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><
+/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></u
+sr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr
+/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/l
+ocal/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/loca
+l/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local
+/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/t
+exlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/tex
+live/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local
+/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfcc0900.pfb></usr/local/t
+exlive/2025/texmf-dist/fonts/type1/public/cm-super/sfcc1000.pfb></usr/local/tex
+live/2025/texmf-dist/fonts/type1/public/cm-super/sfsi1000.pfb></usr/local/texli
+ve/2025/texmf-dist/fonts/type1/public/cm-super/sfss0500.pfb></usr/local/texlive
+/2025/texmf-dist/fonts/type1/public/cm-super/sfss0700.pfb></usr/local/texlive/2
+025/texmf-dist/fonts/type1/public/cm-super/sfss0800.pfb></usr/local/texlive/202
+5/texmf-dist/fonts/type1/public/cm-super/sfss0900.pfb></usr/local/texlive/2025/
+texmf-dist/fonts/type1/public/cm-super/sfss1000.pfb></usr/local/texlive/2025/te
+xmf-dist/fonts/type1/public/cm-super/sfss1200.pfb></usr/local/texlive/2025/texm
+f-dist/fonts/type1/public/cm-super/sfss1440.pfb></usr/local/texlive/2025/texmf-
+dist/fonts/type1/public/cm-super/sfsx0800.pfb></usr/local/texlive/2025/texmf-di
+st/fonts/type1/public/cm-super/sfsx0900.pfb></usr/local/texlive/2025/texmf-dist
+/fonts/type1/public/cm-super/sfsx1000.pfb></usr/local/texlive/2025/texmf-dist/f
+onts/type1/public/cm-super/sfsx1440.pfb></usr/local/texlive/2025/texmf-dist/fon
+ts/type1/public/cm-super/sfsx2488.pfb></usr/local/texlive/2025/texmf-dist/fonts
+/type1/public/cm-super/sftt0900.pfb></usr/local/texlive/2025/texmf-dist/fonts/t
+ype1/public/cm-super/sftt1000.pfb>
+Output written on presentacion.pdf (30 pages, 3172005 bytes).
 PDF statistics:
- 384 PDF objects out of 1000 (max. 8388607)
- 262 compressed objects within 3 object streams
- 59 named destinations out of 1000 (max. 500000)
- 149 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 468 PDF objects out of 1000 (max. 8388607)
+ 303 compressed objects within 4 object streams
+ 67 named destinations out of 1000 (max. 500000)
+ 251 words of extra memory for PDF output out of 10000 (max. 10000000)
 
